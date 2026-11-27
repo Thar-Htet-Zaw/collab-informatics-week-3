@@ -65,6 +65,14 @@ function renderPatients() {
     //If the filter is stable, skip critical patients.
 
     //he return skips only the current patient in the forEach() loop.
+
+    // filter.value is the option chosen in the dropdown; returning here means no card is built for this patient.
+
+    if (filter.value !== "all" && status !== filter.value) {
+
+      return;
+
+    }
  
     const card = document.createElement("article");
 
@@ -76,7 +84,9 @@ function renderPatients() {
 
     // TODO 7: Read the name element and assign it with textContent.
 
-    name.textContent = "Patient name";
+    // textContent inserts the name as plain text, so any HTML or script in the XML won't run (unlike innerHTML).
+
+    name.textContent = patient.querySelector("name").textContent;
  
     const details = document.createElement("p");
 
