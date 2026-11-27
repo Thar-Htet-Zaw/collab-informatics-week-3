@@ -10,6 +10,14 @@
   <!-- TODO 1: Add patient P-102 with status="stable". -->
   <!-- Include name, ward, condition, and one observation. -->
 
-  <!-- TODO 2: In one condition, use &amp; to display an ampersand safely. -->
+  <!-- Second patient: a stable one so the Critical/Stable filters can be tested. id and status are attributes (metadata used by app.js), and the other fields are elements (shown on the page). -->
+  <patient id="P-102" status="stable">
+    <name>Somchai Prasert</name>
+    <ward>General Medicine</ward>
+    <!-- TODO 2: In one condition, use &amp; to display an ampersand safely. -->
+    <!-- A raw & breaks the XML parser, so we write &amp; and the page shows "&". -->
+    <condition>Asthma &amp; mild dehydration</condition>
+    <!-- code = what was measured (blood oxygen), unit = its unit (%). -->
+    <observation code="SpO2" unit="%">97</observation>
+  </patient>
 </clinic>
-
