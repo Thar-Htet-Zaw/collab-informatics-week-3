@@ -16,7 +16,7 @@
     <ward>General Medicine</ward>
     <!-- TODO 2: In one condition, use &amp; to display an ampersand safely. -->
     <!-- A raw & breaks the XML parser, so we write &amp; and the page shows "&". -->
-    <condition>Asthma &amp; mild dehydration</condition>
+    <condition>Asthma & mild dehydration</condition>
     <!-- code = what was measured (blood oxygen), unit = its unit (%). -->
     <observation code="SpO2" unit="%">97</observation>
   </patient>
